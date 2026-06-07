@@ -11,6 +11,7 @@ enum class ScreenId
   Angry,
   Weather,
   Network,
+  Distance,
   Ble
 };
 
